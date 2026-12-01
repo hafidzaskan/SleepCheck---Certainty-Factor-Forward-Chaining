@@ -1,0 +1,421 @@
+{
+  "version": "1.0.0-demo",
+  "meta": {
+    "icd": "ICSD-3",
+    "symptomCount": 21,
+    "disorderCount": 6,
+    "calibration": "Bobot MB/MD adalah rekonstruksi awal untuk demo; wajib divalidasi pakar.",
+    "caseA": {
+      "S01": 1.0,
+      "S02": 0.8,
+      "S03": 0.6,
+      "S04": 0.4,
+      "S05": 0.6,
+      "S06": 0.2,
+      "S07": 0.0,
+      "S08": 0.2,
+      "S09": 0.4,
+      "S10": 0.0,
+      "S11": 0.0,
+      "S12": 0.0,
+      "S13": 0.0,
+      "S14": 0.4,
+      "S15": 0.4,
+      "S16": 0.6,
+      "S17": 0.4,
+      "S18": 0.2,
+      "S19": 0.4,
+      "S20": 0.6,
+      "S21": 0.6
+    },
+    "targets": {
+      "G1": 0.9079,
+      "G5": 0.6382,
+      "G4": 0.5428,
+      "G6": 0.5424,
+      "G2": 0.5148,
+      "G3": 0.2
+    }
+  },
+  "thresholds": {
+    "tinggi": 0.7,
+    "sedang": 0.4,
+    "min_gejala_yakin": 0.4
+  },
+  "symptoms": [
+    {
+      "code": "S01",
+      "group": "DURASI",
+      "text": "Saya butuh lebih dari 30 menit untuk mulai tidur",
+      "helpText": "Rata-rata 2 minggu terakhir."
+    },
+    {
+      "code": "S02",
+      "group": "DURASI",
+      "text": "Saya terbangun tengah malam dan sulit tidur kembali",
+      "helpText": "Terjadi lebih dari 3 kali per minggu."
+    },
+    {
+      "code": "S03",
+      "group": "DURASI",
+      "text": "Saya bangun terlalu dini dan tidak bisa tidur lagi",
+      "helpText": "Bangun minimal 30 menit sebelum jam yang diinginkan."
+    },
+    {
+      "code": "S04",
+      "group": "DAMPAK_SIANG",
+      "text": "Saya mengantuk berat pada siang hari",
+      "helpText": "Sulit menahan kantuk saat beraktivitas."
+    },
+    {
+      "code": "S05",
+      "group": "KUALITAS",
+      "text": "Saya tidur cukup lama tetapi tetap lelah saat bangun",
+      "helpText": "Durasi tidur normal, tetapi tidak terasa segar."
+    },
+    {
+      "code": "S06",
+      "group": "KUALITAS",
+      "text": "Saya mendengkur keras hampir setiap malam",
+      "helpText": "Menurut orang lain di sekitar."
+    },
+    {
+      "code": "S07",
+      "group": "KUALITAS",
+      "text": "Saya berhenti bernapas saat tidur",
+      "helpText": "Disaksikan orang lain; kadang disertai tersedak."
+    },
+    {
+      "code": "S08",
+      "group": "KUALITAS",
+      "text": "Mulut kering atau sakit kepala saat bangun",
+      "helpText": "Terutama pada pagi hari."
+    },
+    {
+      "code": "S09",
+      "group": "DAMPAK_SIANG",
+      "text": "Saya mudah tertidur saat mengemudi, menonton, atau rapat",
+      "helpText": "Tanpa sengaja tertidur singkat."
+    },
+    {
+      "code": "S10",
+      "group": "DAMPAK_SIANG",
+      "text": "Saya mengalami serangan tidur mendadak",
+      "helpText": "Kantuk datang tiba-tiba dan sulit ditahan."
+    },
+    {
+      "code": "S11",
+      "group": "KUALITAS",
+      "text": "Kekuatan otot saya melemah saat tertawa atau marah",
+      "helpText": "Lutut lemas, kepala menunduk, atau bicara pelo."
+    },
+    {
+      "code": "S12",
+      "group": "KUALITAS",
+      "text": "Saya berhalusinasi saat akan tidur atau baru bangun",
+      "helpText": "Melihat/mendengar sesuatu yang tidak ada."
+    },
+    {
+      "code": "S13",
+      "group": "KUALITAS",
+      "text": "Saya tidak bisa menggerakkan tubuh saat bangun",
+      "helpText": "Sadar tetapi lumpuh sesaat (sleep paralysis)."
+    },
+    {
+      "code": "S14",
+      "group": "GERAKAN",
+      "text": "Ada dorongan kuat untuk menggerakkan kaki saat beristirahat",
+      "helpText": "Muncul saat duduk atau berbaring."
+    },
+    {
+      "code": "S15",
+      "group": "GERAKAN",
+      "text": "Kaki terasa tidak nyaman dan membaik bila digerakkan",
+      "helpText": "Menggeliat, berjalan, atau menggosok kaki."
+    },
+    {
+      "code": "S16",
+      "group": "GERAKAN",
+      "text": "Keluhan pada kaki memburuk pada malam hari",
+      "helpText": "Paling terasa saat menjelang tidur."
+    },
+    {
+      "code": "S17",
+      "group": "KUALITAS",
+      "text": "Saya tidur lebih dari 9 jam tetapi tidak segar",
+      "helpText": "Tidur panjang tanpa rasa pulih."
+    },
+    {
+      "code": "S18",
+      "group": "DAMPAK_SIANG",
+      "text": "Saya butuh tidur siang panjang dan masih lelah setelahnya",
+      "helpText": "Tidur siang >1 jam, tetap mengantuk."
+    },
+    {
+      "code": "S19",
+      "group": "JADWAL",
+      "text": "Jam tidur dan bangun saya bergeser jauh dari jadwal yang diinginkan",
+      "helpText": "Mis. baru bisa tidur pukul 03.00."
+    },
+    {
+      "code": "S20",
+      "group": "JADWAL",
+      "text": "Saya sulit tidur pada jam yang wajar dan baru bisa tidur sangat larut",
+      "helpText": "Meski sudah mencoba tidur lebih awal."
+    },
+    {
+      "code": "S21",
+      "group": "JADWAL",
+      "text": "Pola tidur saya berubah drastis di akhir pekan atau hari libur",
+      "helpText": "Selisih jam bangun >2 jam."
+    }
+  ],
+  "disorders": [
+    {
+      "code": "G1",
+      "name": "Insomnia",
+      "description": "Kesulitan memulai atau mempertahankan tidur yang berlangsung lama.",
+      "referralAdvice": "Konsultasi ke dokter untuk evaluasi insomnia dan terapi perilaku tidur."
+    },
+    {
+      "code": "G2",
+      "name": "Sleep Apnea Obstruktif",
+      "description": "Henti napas berulang saat tidur akibat sumbatan saluran napas atas.",
+      "referralAdvice": "Pemeriksaan tidur (poligrafi/polisonografi) oleh dokter spesialis."
+    },
+    {
+      "code": "G3",
+      "name": "Narkolepsi",
+      "description": "Gangguan neurologis dengan kantuk berlebihan dan serangan tidur.",
+      "referralAdvice": "Rujukan ke dokter spesialis saraf untuk pemeriksaan lanjutan."
+    },
+    {
+      "code": "G4",
+      "name": "Restless Legs Syndrome",
+      "description": "Dorongan menggerakkan kaki yang muncul saat istirahat.",
+      "referralAdvice": "Konsultasi ke dokter; periksa kemungkinan kekurangan zat besi."
+    },
+    {
+      "code": "G5",
+      "name": "Hipersomnia",
+      "description": "Kantuk berlebihan meskipun durasi tidur mencukupi atau berlebih.",
+      "referralAdvice": "Evaluasi medis untuk mencari penyebab kantuk berlebihan."
+    },
+    {
+      "code": "G6",
+      "name": "Gangguan Ritme Sirkadian",
+      "description": "Jadwal tidur-bangun bergeser dari ritme yang diinginkan.",
+      "referralAdvice": "Konsultasi mengenai terapi cahaya dan penjadwalan tidur."
+    }
+  ],
+  "rules": [
+    {
+      "id": "R-G1-S01",
+      "disorderCode": "G1",
+      "symptomCode": "S01",
+      "mb": 0.7,
+      "md": 0.1,
+      "note": "Kriteria insomnia: latensi tidur >30 menit."
+    },
+    {
+      "id": "R-G1-S02",
+      "disorderCode": "G1",
+      "symptomCode": "S02",
+      "mb": 0.65,
+      "md": 0.15,
+      "note": "Terbangun malam hari berulang."
+    },
+    {
+      "id": "R-G1-S03",
+      "disorderCode": "G1",
+      "symptomCode": "S03",
+      "mb": 0.6,
+      "md": 0.2,
+      "note": "Bangun dini hari (early morning awakening)."
+    },
+    {
+      "id": "R-G1-S05",
+      "disorderCode": "G1",
+      "symptomCode": "S05",
+      "mb": 0.92511,
+      "md": 0.1,
+      "note": "Tidur tidak restoratif; bobot dikalibrasi."
+    },
+    {
+      "id": "R-G2-S06",
+      "disorderCode": "G2",
+      "symptomCode": "S06",
+      "mb": 0.85,
+      "md": 0.1,
+      "note": "Mendengkur keras merupakan gejala tersering OSA."
+    },
+    {
+      "id": "R-G2-S07",
+      "disorderCode": "G2",
+      "symptomCode": "S07",
+      "mb": 0.92,
+      "md": 0.05,
+      "note": "Henti napas saat tidur — gejala paling khas OSA."
+    },
+    {
+      "id": "R-G2-S08",
+      "disorderCode": "G2",
+      "symptomCode": "S08",
+      "mb": 0.7,
+      "md": 0.15,
+      "note": "Mulut kering/sakit kepala pagi akibat napas lewat mulut."
+    },
+    {
+      "id": "R-G2-S09",
+      "disorderCode": "G2",
+      "symptomCode": "S09",
+      "mb": 0.45,
+      "md": 0.35,
+      "note": "Kantuk siang akibat fragmentasi tidur."
+    },
+    {
+      "id": "R-G2-S04",
+      "disorderCode": "G2",
+      "symptomCode": "S04",
+      "mb": 0.929753,
+      "md": 0.1,
+      "note": "Kantuk berlebihan siang hari; bobot dikalibrasi."
+    },
+    {
+      "id": "R-G3-S10",
+      "disorderCode": "G3",
+      "symptomCode": "S10",
+      "mb": 0.9,
+      "md": 0.1,
+      "note": "Serangan tidur mendadak khas narkolepsi."
+    },
+    {
+      "id": "R-G3-S11",
+      "disorderCode": "G3",
+      "symptomCode": "S11",
+      "mb": 0.88,
+      "md": 0.12,
+      "note": "Katapleksi sangat khas narkolepsi tipe 1."
+    },
+    {
+      "id": "R-G3-S12",
+      "disorderCode": "G3",
+      "symptomCode": "S12",
+      "mb": 0.85,
+      "md": 0.1,
+      "note": "Halusinasi hipnagogik."
+    },
+    {
+      "id": "R-G3-S13",
+      "disorderCode": "G3",
+      "symptomCode": "S13",
+      "mb": 0.8,
+      "md": 0.15,
+      "note": "Sleep paralysis berulang."
+    },
+    {
+      "id": "R-G3-S04",
+      "disorderCode": "G3",
+      "symptomCode": "S04",
+      "mb": 0.3,
+      "md": 0.2,
+      "note": "Kantuk siang (gejala bersama)."
+    },
+    {
+      "id": "R-G3-S09",
+      "disorderCode": "G3",
+      "symptomCode": "S09",
+      "mb": 0.616667,
+      "md": 0.2,
+      "note": "Kantuk saat aktivitas monoton; bobot dikalibrasi."
+    },
+    {
+      "id": "R-G4-S14",
+      "disorderCode": "G4",
+      "symptomCode": "S14",
+      "mb": 0.8,
+      "md": 0.15,
+      "note": "Dorongan menggerakkan tungkai saat istirahat."
+    },
+    {
+      "id": "R-G4-S15",
+      "disorderCode": "G4",
+      "symptomCode": "S15",
+      "mb": 0.75,
+      "md": 0.2,
+      "note": "Gejala mereda dengan gerakan."
+    },
+    {
+      "id": "R-G4-S16",
+      "disorderCode": "G4",
+      "symptomCode": "S16",
+      "mb": 0.5965,
+      "md": 0.25,
+      "note": "Gejala memburuk pada malam hari; bobot dikalibrasi."
+    },
+    {
+      "id": "R-G5-S04",
+      "disorderCode": "G5",
+      "symptomCode": "S04",
+      "mb": 0.6,
+      "md": 0.2,
+      "note": "Kantuk berlebihan siang hari."
+    },
+    {
+      "id": "R-G5-S05",
+      "disorderCode": "G5",
+      "symptomCode": "S05",
+      "mb": 0.55,
+      "md": 0.25,
+      "note": "Tidur tidak restoratif."
+    },
+    {
+      "id": "R-G5-S09",
+      "disorderCode": "G5",
+      "symptomCode": "S09",
+      "mb": 0.7,
+      "md": 0.15,
+      "note": "Tertidur tanpa sengaja pada aktivitas pasif."
+    },
+    {
+      "id": "R-G5-S17",
+      "disorderCode": "G5",
+      "symptomCode": "S17",
+      "mb": 0.8,
+      "md": 0.1,
+      "note": "Durasi tidur panjang tanpa rasa pulih."
+    },
+    {
+      "id": "R-G5-S18",
+      "disorderCode": "G5",
+      "symptomCode": "S18",
+      "mb": 0.423528,
+      "md": 0.1,
+      "note": "Tidur siang panjang tidak memulihkan; bobot dikalibrasi."
+    },
+    {
+      "id": "R-G6-S19",
+      "disorderCode": "G6",
+      "symptomCode": "S19",
+      "mb": 0.7,
+      "md": 0.15,
+      "note": "Pergeseran jadwal tidur-bangun."
+    },
+    {
+      "id": "R-G6-S20",
+      "disorderCode": "G6",
+      "symptomCode": "S20",
+      "mb": 0.65,
+      "md": 0.2,
+      "note": "Pola tidur tertunda (delayed sleep phase)."
+    },
+    {
+      "id": "R-G6-S21",
+      "disorderCode": "G6",
+      "symptomCode": "S21",
+      "mb": 0.527245,
+      "md": 0.2,
+      "note": "Perbedaan jam tidur hari kerja vs libur; bobot dikalibrasi."
+    }
+  ]
+}

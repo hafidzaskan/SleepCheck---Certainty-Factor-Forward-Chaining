@@ -1,0 +1,119 @@
+PETUNJUK PENGGUNAAN:
+1. Buka aplikasi SleepCheck (jalankan: py main.py).
+2. Di halaman Beranda, klik menu "Kelola Pakar" di pojok kanan atas.
+3. Salin data dari file ini ke kolom-kolom yang sesuai di formulir aplikasi.
+4. Klik tombol "Simpan Gangguan ke Basis Pengetahuan".
+5. Selesai! Gangguan baru langsung aktif di kuisioner dan hasil skrining.
+
+Catatan: Untuk mereset kembali ke 6 gangguan awal, cukup klik tombol 
+"Reset ke Data Default" di pojok kiri bawah menu Kelola Pakar.
+
+
+CONTOH 1: GANGGUAN KE-7 (G7)
+
+Nama Gangguan : Sleep Bruxism (Mengertakkan Gigi)
+Kategori Medis: Sleep-Related Movement Disorder (ICD-11: 7A81 / ICSD-3)
+Rujukan Ilmiah: Mayo Clinic & NIH Bookshelf (https://www.ncbi.nlm.nih.gov/books/NBK482466/)
+
+[KOLOM FORMULIR GANGGUAN]
+
+Kode Gangguan       : G7
+Nama Gangguan       : Sleep Bruxism (Mengertakkan Gigi)
+Deskripsi Singkat   : Kondisi menggesekkan, mengertakkan, atau mengatupkan rahang dan gigi secara tidak sadar saat tidur lelap.
+Saran Rujukan Medis : Konsultasi ke dokter gigi spesialis atau klinik tidur untuk evaluasi keausan gigi dan pembuatan pelindung gigi (night guard).
+
+[ATURAN GEJALA 1 - GEJALA BARU]
+(Centang: "Buat gejala baru khusus untuk gangguan ini")
+Kode Gejala      : S22
+Kategori         : KUALITAS
+Teks Pertanyaan  : Rahang terasa kaku, nyeri sendi rahang, atau gigi ngilu saat bangun tidur pagi hari
+Nilai MB         : 0.85
+Nilai MD         : 0.10
+(CF Pakar = 0.75 -> Indikasi Kuat)
+Catatan Aturan   : Nyeri otot rahang pagi hari adalah indikator utama bruxism nokturnal.
+-> Klik: "+ Tambahkan Aturan ini ke Daftar"
+
+[ATURAN GEJALA 2 - GEJALA LAMA DARI DROPDOWN]
+(Hapus centang "Buat gejala baru", lalu pilih dari dropdown)
+Pilih Gejala     : S08 - Mulut kering atau sakit kepala saat bangun...
+Nilai MB         : 0.50
+Nilai MD         : 0.20
+(CF Pakar = 0.30 -> Indikasi Pendukung)
+Catatan Aturan   : Ketegangan otot rahang saat tidur sering memicu sakit kepala tegang di pagi hari.
+-> Klik: "+ Tambahkan Aturan ini ke Daftar"
+
+-> Setelah kedua aturan masuk ke daftar, klik tombol hijau:
+   "Simpan Gangguan ke Basis Pengetahuan"
+
+
+CONTOH 2: GANGGUAN KE-8 (G8)
+
+Nama Gangguan : Somnambulisme (Tidur Berjalan)
+Kategori Medis: NREM Parasomnia (ICD-11: 7B00 / ICSD-3)
+Rujukan Ilmiah: Mayo Clinic & NIH Bookshelf (https://www.ncbi.nlm.nih.gov/books/NBK551694/)
+
+[KOLOM FORMULIR GANGGUAN]
+Kode Gangguan       : G8
+Nama Gangguan       : Somnambulisme (Tidur Berjalan)
+Deskripsi Singkat   : Perilaku motorik kompleks di mana seseorang bangkit dari tempat tidur dan berjalan atau beraktivitas dalam keadaan tidur tanpa kesadaran penuh.
+Saran Rujukan Medis : Konsultasi ke dokter spesialis saraf (neurologi) atau psikiater untuk evaluasi parasomnia dan memastikan keamanan lingkungan kamar tidur.
+
+[ATURAN GEJALA 1 - GEJALA BARU]
+(Centang: "Buat gejala baru khusus untuk gangguan ini")
+Kode Gejala      : S23
+Kategori         : GERAKAN
+Teks Pertanyaan  : Saya dilaporkan pernah bangkit, berjalan, atau beraktivitas saat tidur tanpa sadar dan lupa saat bangun
+Nilai MB         : 0.90
+Nilai MD         : 0.10
+(CF Pakar = 0.80 -> Patognomonik / Kriteria Utama)
+Catatan Aturan   : Aktivitas motorik tanpa sadar dengan amnesia episode adalah kriteria diagnostik somnambulisme.
+-> Klik: "+ Tambahkan Aturan ini ke Daftar"
+
+[ATURAN GEJALA 2 - GEJALA LAMA DARI DROPDOWN]
+(Hapus centang "Buat gejala baru", lalu pilih dari dropdown)
+Pilih Gejala     : S05 - Saya tidur cukup lama tetapi tetap lelah saat bangun...
+Nilai MB         : 0.60
+Nilai MD         : 0.20
+(CF Pakar = 0.40 -> Indikasi Pendukung)
+Catatan Aturan   : Parasomnia mengganggu arsitektur tidur gelombang lambat sehingga tubuh tidak merasa segar.
+-> Klik: "+ Tambahkan Aturan ini ke Daftar"
+
+-> Setelah kedua aturan masuk ke daftar, klik tombol hijau:
+   "Simpan Gangguan ke Basis Pengetahuan"
+
+
+
+CONTOH 3: GANGGUAN CADANGAN (G9)
+
+Nama Gangguan : Nightmare Disorder (Gangguan Mimpi Buruk)
+Kategori Medis: REM Parasomnia (ICD-11: 7B02 / ICSD-3)
+Rujukan Ilmiah: Mayo Clinic (https://www.mayoclinic.org/diseases-conditions/nightmare-disorder/symptoms-causes/syc-20353515)
+
+[KOLOM FORMULIR GANGGUAN]
+
+Kode Gangguan       : G9
+Nama Gangguan       : Nightmare Disorder (Gangguan Mimpi Buruk)
+Deskripsi Singkat   : Episode berulang mimpi menakutkan yang menyebabkan terbangun mendadak dengan kewaspadaan penuh dan ingatan mimpi yang detail.
+Saran Rujukan Medis : Konsultasi ke psikolog atau psikiater untuk evaluasi tingkat stres/trauma dan terapi citra visual (Imagery Rehearsal Therapy).
+
+[ATURAN GEJALA 1 - GEJALA BARU]
+(Centang: "Buat gejala baru khusus untuk gangguan ini")
+Kode Gejala      : S24
+Kategori         : KUALITAS
+Teks Pertanyaan  : Saya sering terbangun karena mimpi buruk yang sangat mencekam dan mengingat jelas isi mimpinya
+Nilai MB         : 0.85
+Nilai MD         : 0.10
+(CF Pakar = 0.75)
+Catatan Aturan   : Terbangun mendadak dengan ingatan mimpi detail adalah ciri khas gangguan mimpi buruk.
+-> Klik: "+ Tambahkan Aturan ini ke Daftar"
+
+[ATURAN GEJALA 2 - GEJALA LAMA DARI DROPDOWN]
+(Hapus centang "Buat gejala baru", lalu pilih dari dropdown)
+Pilih Gejala     : S02 - Saya terbangun tengah malam dan sulit tidur kembali...
+Nilai MB         : 0.65
+Nilai MD         : 0.15
+(CF Pakar = 0.50)
+Catatan Aturan   : Terbangun malam hari akibat mimpi buruk memicu kecemasan untuk tidur kembali.
+-> Klik: "+ Tambahkan Aturan ini ke Daftar"
+
+
